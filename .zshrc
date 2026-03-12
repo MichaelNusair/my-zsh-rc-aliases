@@ -205,3 +205,6 @@ alias resethardomaster="gfa && git reset --hard origin/master"
 
 # open cursor b
 alias ocb="open -n /Applications/Cursor.app --args  --user-data-dir ~/cursor-profile-account-b"
+
+alias gpf="git push --force"
+export PATH="$HOME/.local/bin:$PATH"
